@@ -1,9 +1,7 @@
 name: Python package
 
 on:
-  push:
-  pull_request:
-    branches: ["main"]
+  workflow_call:
 
 permissions:
   contents: read

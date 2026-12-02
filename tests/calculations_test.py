@@ -70,6 +70,11 @@ def test_get_nth_fibonacci_ten():
     assert result == 55
 
 
+def test_get_nth_fibonacci_eleven():
+    """Test with n=11."""
+    assert get_nth_fibonacci(11) == 89
+
+
 def test_area_of_circle_negative_radius():
     """Test that a negative radius raises ValueError."""
     with pytest.raises(ValueError, match="Radius cannot be negative"):
